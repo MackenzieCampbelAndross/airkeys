@@ -146,3 +146,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->
 <!-- commit-log: style(controls): polish instrument selector card borders and active gradients -->
 <!-- commit-log: feat(audio): add marimba and pipe organ waveform harmonic modeling -->
+<!-- commit-log: test(audio): verify volume master gain clamping between 0 and 1 -->
