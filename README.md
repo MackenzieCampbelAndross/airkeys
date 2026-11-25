@@ -137,3 +137,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(audio): minimize garbage collection overhead in polyphonic voice allocation -->
 <!-- commit-log: style(keyboard): refine black key horizontal alignment and 3D depth shadows -->
 <!-- commit-log: fix(vision): clamp fingertip velocity multiplier to avoid audio clipping -->
+<!-- commit-log: feat(scales): expand scale catalog with blues and natural minor formulas -->
