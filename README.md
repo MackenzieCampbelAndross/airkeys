@@ -150,3 +150,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: docs(architecture): document Web Audio API node routing and spatial delay network -->
 <!-- commit-log: refactor(vision): optimize spatial collision detection for black key bounding boxes -->
 <!-- commit-log: perf(canvas): throttle landmark canvas repaint to display refresh rate -->
+<!-- commit-log: style(header): polish active scale and instrument status badge typography -->
