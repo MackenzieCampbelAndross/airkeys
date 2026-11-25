@@ -145,3 +145,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(store): debounce calibration updates to eliminate unnecessary re-renders -->
 <!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->
 <!-- commit-log: style(controls): polish instrument selector card borders and active gradients -->
+<!-- commit-log: feat(audio): add marimba and pipe organ waveform harmonic modeling -->
