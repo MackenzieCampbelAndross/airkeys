@@ -157,3 +157,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(ui): add tooltips to calibration sliders detailing physics parameters -->
 <!-- commit-log: test(integration): verify multi-octave chord triggering via simulated gestures -->
 <!-- commit-log: docs(readme): add visual gesture tracking screenshots and usage instructions -->
+<!-- commit-log: release: finalize v1.0.0 production build verification -->
