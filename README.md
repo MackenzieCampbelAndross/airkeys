@@ -142,3 +142,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(vision): polish skeleton node connecting lines and pulsing hit indicators -->
 <!-- commit-log: fix(recorder): ensure playback timers are cleared on component unmount -->
 <!-- commit-log: refactor(types): ensure strict typing across PitchClass and ChordType enums -->
+<!-- commit-log: perf(store): debounce calibration updates to eliminate unnecessary re-renders -->
