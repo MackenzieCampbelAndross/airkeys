@@ -140,3 +140,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(scales): expand scale catalog with blues and natural minor formulas -->
 <!-- commit-log: test(scales): verify octave transposition retains accurate pitch intervals -->
 <!-- commit-log: style(vision): polish skeleton node connecting lines and pulsing hit indicators -->
+<!-- commit-log: fix(recorder): ensure playback timers are cleared on component unmount -->
