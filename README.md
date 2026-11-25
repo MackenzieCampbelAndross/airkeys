@@ -138,3 +138,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(keyboard): refine black key horizontal alignment and 3D depth shadows -->
 <!-- commit-log: fix(vision): clamp fingertip velocity multiplier to avoid audio clipping -->
 <!-- commit-log: feat(scales): expand scale catalog with blues and natural minor formulas -->
+<!-- commit-log: test(scales): verify octave transposition retains accurate pitch intervals -->
