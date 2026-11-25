@@ -143,3 +143,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(recorder): ensure playback timers are cleared on component unmount -->
 <!-- commit-log: refactor(types): ensure strict typing across PitchClass and ChordType enums -->
 <!-- commit-log: perf(store): debounce calibration updates to eliminate unnecessary re-renders -->
+<!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->
