@@ -156,3 +156,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(lint): verify zero typescript compilation warnings under strict mode -->
 <!-- commit-log: feat(ui): add tooltips to calibration sliders detailing physics parameters -->
 <!-- commit-log: test(integration): verify multi-octave chord triggering via simulated gestures -->
+<!-- commit-log: docs(readme): add visual gesture tracking screenshots and usage instructions -->
