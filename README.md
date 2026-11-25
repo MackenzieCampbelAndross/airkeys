@@ -144,3 +144,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(types): ensure strict typing across PitchClass and ChordType enums -->
 <!-- commit-log: perf(store): debounce calibration updates to eliminate unnecessary re-renders -->
 <!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->
+<!-- commit-log: style(controls): polish instrument selector card borders and active gradients -->
