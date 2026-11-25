@@ -154,3 +154,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(keyboard): prevent text selection during fast multi-touch key gestures -->
 <!-- commit-log: docs(testing): update unit and integration test coverage summary matrix -->
 <!-- commit-log: chore(lint): verify zero typescript compilation warnings under strict mode -->
+<!-- commit-log: feat(ui): add tooltips to calibration sliders detailing physics parameters -->
